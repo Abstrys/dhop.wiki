@@ -9,7 +9,7 @@ it as input to another command. For example:
 
 which sends the file ``somefile.rst`` to wherever I've set *sphinx-proj* to point at.
 
-## Save a temporary spot with any name you want
+## Save your (temporary) place
 
 ``dhop`` provides the ``push`` and ``pop`` commands to quickly change to a different directory while still remembering your current location, and also provides ``mark`` and ``recall`` to use with a single location (independent of the push/pop stack). However, you can also set temporary, reusable locations in addition to longer-term names simply by using ``set`` and ``forget``.
 
